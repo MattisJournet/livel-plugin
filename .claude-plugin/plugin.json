@@ -1,0 +1,21 @@
+{
+  "name": "livel",
+  "displayName": "Livel",
+  "version": "1.0.0",
+  "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create records, move pipeline stages and design new pipelines and workflows.",
+  "author": {
+    "name": "Zaptek",
+    "url": "https://www.livel.app"
+  },
+  "homepage": "https://www.livel.app",
+  "repository": "https://github.com/MattisJournet/livel-plugin",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "sales",
+    "pipeline",
+    "small business",
+    "workflows"
+  ],
+  "privacyPolicyUrl": "https://www.livel.app/legal/privacy"
+}

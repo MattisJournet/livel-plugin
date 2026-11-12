@@ -1,0 +1,18 @@
+{
+  "name": "livel",
+  "owner": {
+    "name": "Zaptek",
+    "url": "https://www.livel.app"
+  },
+  "metadata": {
+    "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create records, move pipeline stages and design new pipelines and workflows.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "livel",
+      "source": "./",
+      "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create records, move pipeline stages and design new pipelines and workflows."
+    }
+  ]
+}
