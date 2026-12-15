@@ -6,6 +6,8 @@ This plugin connects Claude to Livel's MCP server (https://www.livel.app/mcp) an
 
 Install it in Claude Code: `/plugin install livel --marketplace MattisJournet/livel-plugin`
 
+This repository holds the plugin alone, under the MIT license. Livel itself is a commercial service, not open source, with its prices on its website.
+
 - Website: https://www.livel.app
 - Support: https://www.livel.app/support
 - Privacy policy: https://www.livel.app/legal/privacy
