@@ -1,10 +1,10 @@
 {
   "name": "livel",
   "displayName": "Livel",
-  "version": "1.0.0",
-  "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create records, move pipeline stages and design new pipelines and workflows.",
+  "version": "1.1.0",
+  "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create, update and delete records, move pipeline stages, design new pipelines, send emails from your mailbox, publish applications and manage access in the workspaces you grant.",
   "author": {
-    "name": "Zaptek",
+    "name": "LIVEL",
     "url": "https://www.livel.app"
   },
   "homepage": "https://www.livel.app",
@@ -14,8 +14,10 @@
     "crm",
     "sales",
     "pipeline",
-    "small business",
-    "workflows"
+    "small business"
   ],
-  "privacyPolicyUrl": "https://www.livel.app/legal/privacy"
+  "privacyPolicyUrl": "https://www.livel.app/legal/privacy",
+  "termsOfServiceUrl": "https://www.livel.app/legal/terms",
+  "supportUrl": "https://www.livel.app/support",
+  "documentationUrl": "https://www.livel.app/assistants"
 }
