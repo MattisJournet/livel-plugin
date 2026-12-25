@@ -5,8 +5,7 @@
     "url": "https://www.livel.app"
   },
   "metadata": {
-    "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create, update and delete records, move pipeline stages, design new pipelines, send emails from your mailbox, publish applications and manage access in the workspaces you grant.",
-    "version": "1.1.1"
+    "description": "Read and update your Livel CRM from the conversation: find clients, analyze deals, create, update and delete records, move pipeline stages, design new pipelines, send emails from your mailbox, publish applications and manage access in the workspaces you grant."
   },
   "plugins": [
     {

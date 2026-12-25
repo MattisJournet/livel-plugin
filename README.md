@@ -2,7 +2,9 @@
 
 Read and update your Livel CRM from the conversation: find clients, analyze deals, create, update and delete records, move pipeline stages, design new pipelines, send emails from your mailbox, publish applications and manage access in the workspaces you grant.
 
-This plugin connects Claude to Livel's MCP server (https://www.livel.app/mcp) and adds the skills that explain how to work with it: workflows, data-modeling, sequences, dashboards. You sign in to Livel and choose which workspaces and rights Claude receives when you connect; you can disconnect it at any time from Livel's settings.
+This plugin connects Claude to Livel's MCP server (https://www.livel.app/mcp). You sign in to Livel and choose which workspaces and rights Claude receives when you connect; you can disconnect it at any time from Livel's settings.
+
+The server also serves its skills, which explain how to carry out each type of task in Livel (modeling objects, building dashboards…): Claude loads them through MCP's skills extension, and any client reads them with the `list_skills` and `read_skill` tools. They are always those of the version online.
 
 ## What the server's tools can change
 
